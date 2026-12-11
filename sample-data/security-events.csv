@@ -1,0 +1,8 @@
+timestamp,source_ip,username,event,status,message
+2026-12-11T10:00:00Z,198.51.100.23,j.smith,Authentication,Failed,Invalid password for user j.smith
+2026-12-11T10:01:00Z,198.51.100.23,j.smith,Authentication,Failed,Invalid password for user j.smith
+2026-12-11T10:02:00Z,198.51.100.23,j.smith,Authentication,Failed,Invalid password for user j.smith
+2026-12-11T10:04:00Z,203.0.113.42,admin,Login,Success,Privileged account login recorded
+2026-12-11T10:08:00Z,192.0.2.88,svc-backup,Process,Observed,powershell.exe launched by scheduled task
+2026-12-11T10:12:00Z,203.0.113.77,guest,Network,Observed,Port sweep pattern flagged by sample telemetry
+2026-12-11T10:15:00Z,192.0.2.14,m.lee,Authentication,Success,Normal interactive login
